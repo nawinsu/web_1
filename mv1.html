@@ -1,8 +1,62 @@
-<html>
+<!DOCTYPE html>
+<html lang="th">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Arcane</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-            <div style="background-color: blue; height: 300; width: 500;"></div>
+        <div class="page">
+            <div style="background-image: url(img/arcane-banner.jpg), url(img/arcane.jpg)" class="banner">
+                <video
+                        controls
+                        playsInline
+                        preload="metadata"
+                        poster="/images/poster.jpg"
+                        className="w-full max-w-xl rounded-xl"
+                         class="video">
+  <source src="/img/Arcane.mp4" type="video/mp4" />
+  เบราว์เซอร์นี้ไม่รองรับวิดีโอ
+</video>
+            </div>
+
+            <div class="info">
+                <img src="img/arcane.jpg" alt="โปสเตอร์ Arcane" class="poster">
+                <div class="detail">
+                    <h1 class="movie-title">Arcane</h1>
+                    <div class="rating">
+                        <span class="star">★ 9.0/10</span>
+                        <span>|</span>
+                        <span class="rate">Rate</span>
+                    </div>
+                    <div class="premiere">
+                        Season 2 premiered Saturday, Nov. 9, 2024 on Netflix
+                    </div>
+                    <p class="story">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reprehenderit, minus doloremque! Facilis repellendus, facere recusandae exercitationem libero molestiae iste dolor, a debitis doloremque quos asperiores ab quisquam? Illo, fugit beatae?
+                    </p>
+                </div>
+            </div>
+
+            <div class="cast">
+                <div class="actor">
+                    <div class="face" style="background-image: url(img/hailee.jpg);"></div>
+                    <div class="actor-name">Hailee Steinfeld</div>
+                </div>
+                <div class="actor">
+                    <div class="face" style="background-image: url(img/ella.jpg);"></div>
+                    <div class="actor-name">Ella Purnell</div>
+                </div>
+                <div class="actor">
+                    <div class="face" style="background-image: url(img/kavin.jpg);"></div>
+                    <div class="actor-name">Kevin Alejandro</div>
+                </div>
+                <div class="actor">
+                    <div class="face" style="background-image: url(img/katie.jpg   );"></div>
+                    <div class="actor-name">Katie Leung</div>
+                </div>
+            </div>
+        </div>
     </body>
 </html>
